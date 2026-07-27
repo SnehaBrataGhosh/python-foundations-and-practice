@@ -1,6 +1,6 @@
 # Python Foundations & Practice
 A personal learning repo where I worked through Python basics chapter by chapter and solve small practice problems every day.
-I built this while preparing for software roles (including opportunities in Japan). It is not a finished product — it is a record of how I learn, practice, and improve over time.
+I built this while preparing for software roles. It is not a finished product — it is a record of how I learn, practice, and improve over time.
 I already made multiple reops for ech chapter, I learnt my mistake and now I have documented my learnings in one single repo,
 I belive learing is the forever practice, I made a mistake and i am now learing and improving myself
 ---
