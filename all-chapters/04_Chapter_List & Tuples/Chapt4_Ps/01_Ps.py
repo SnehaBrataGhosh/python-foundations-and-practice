@@ -1,0 +1,17 @@
+#How to enterseven different fruits named in the list using input function
+fruits=[]
+a= input("Enter any fruit neme")
+fruits.append(a)
+b= input("Enter any fruit neme")
+fruits.append(b)
+c= input("Enter any fruit neme")
+fruits.append(c)
+d= input("Enter any fruit neme")
+fruits.append(d)
+e= input("Enter any fruit neme")
+fruits.append(e)
+f= input("Enter any fruit neme")
+fruits.append(f)
+h= input("Enter any fruit neme")
+fruits.append(h)
+print(fruits)
