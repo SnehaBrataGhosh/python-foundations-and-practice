@@ -1,0 +1,23 @@
+Import the math module and print the square root of 256.
+
+Use random.randint() to generate a random number between 1 and 100.
+
+Import only factorial from math and calculate 7!.
+
+Create your own module calc.py with add, sub, and mul functions. Import and use them in another file.
+
+Show the difference between import math and from math import *.
+
+Install and use requests to fetch data from https://api.github.com.
+
+Import datetime and print today’s date.
+
+Write a program that imports a custom module twice — demonstrate how Python caches it (sys.modules).
+
+Explain the use of __name__ == "__main__" in modules with an example.
+
+Create a script using the os module that lists all files in the current directory.
+
+Demonstrate the use of sys.argv to read command-line arguments.
+
+Write a Python program that imports statistics and calculates the mean and median of a list.

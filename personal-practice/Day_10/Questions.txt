@@ -1,0 +1,18 @@
+Modules (Q106–Q110):
+106. Import the math module and print the square root of 144.
+107. Use random to generate a random integer between 1 and 100.
+108. Import only the pi value from math and print it.
+109. Write a program to display today’s date using datetime.
+110. Create your own module mymodule.py with a function add(a,b) and use it in another file.
+
+File Handling (Q111–Q120):
+111. Write a program to create a file and write "Hello Python" in it.
+112. Read the content of the file created above.
+113. Append "This is an extra line." to the same file.
+114. Write a program to count how many lines are in a file.
+115. Write a program to count the number of words in a file.
+116. Write a program to copy the contents of one file into another.
+117. Write a program to read a file line by line and print each line.
+118. Write a program that writes a list of strings to a file (use writelines).
+119. Write a program to handle the error when a file is not found.
+120. Write a program using with open() to safely read a file without needing close().

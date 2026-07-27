@@ -1,0 +1,29 @@
+Write a function to add two numbers.
+
+Write a function to find factorial using recursion.
+
+Function to calculate Fibonacci series using recursion.
+
+Function to reverse a string.
+
+Function with default arguments.
+
+Function with keyword arguments.
+
+Function using *args to sum all numbers.
+
+Function using **kwargs to print key-value pairs.
+
+Function to check if a number is prime.
+
+Function to calculate GCD of two numbers.
+
+Function to count vowels in a string.
+
+Function that returns multiple values.
+
+Recursive function to find sum of digits.
+
+Function to check palindrome using recursion.
+
+Function to find power of a number using recursion.

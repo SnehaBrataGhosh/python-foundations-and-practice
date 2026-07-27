@@ -1,0 +1,19 @@
+Write a program that divides two numbers. Handle ZeroDivisionError.
+
+Raise a custom exception NegativeNumberError if a number is negative.
+
+Demonstrate try-except-finally with a file operation.
+
+Show how to catch multiple exceptions (ValueError, ZeroDivisionError).
+
+Write a program to validate integer input with try-except.
+
+Demonstrate else block in exception handling.
+
+Raise ValueError manually when input is not in range 1–10.
+
+Write a program to handle dictionary key error.
+
+Create a nested try-except block example.
+
+Show how exception propagation works inside a function.

@@ -1,0 +1,21 @@
+Create a new file test.txt and write “Python DevOps Roadmap” into it.
+
+Read and print the contents of test.txt.
+
+Append “Consistency is the key” to the same file.
+
+Use with open to read a file safely.
+
+Count the number of words in a text file.
+
+Write a program to copy contents from one file to another.
+
+Read a CSV file using csv.reader() and print rows.
+
+Write a dictionary to a CSV file using csv.DictWriter.
+
+Convert a Python dictionary into JSON and save it in data.json.
+
+Read data.json back into Python as a dictionary.
+
+Handle file not found error using exception handling.

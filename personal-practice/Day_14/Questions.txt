@@ -1,0 +1,23 @@
+Create a Car class with attributes brand & model. Make two objects.
+
+Create a Student class with __init__, initialize name & age, and print them.
+
+Show difference between class variable and instance variable with example.
+
+Add a method get_details() in Student class.
+
+Show how constructors are automatically called.
+
+Create a BankAccount class with deposit() and withdraw() methods.
+
+Write a program with a default constructor and parameterized constructor.
+
+Create a class Circle with radius and a method to calculate area.
+
+Show how to update attributes of an object after creation.
+
+Write a class Employee with salary and method to increase salary.
+
+Create a class with both instance methods and class methods.
+
+Demonstrate @staticmethod with a utility function.

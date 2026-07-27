@@ -1,0 +1,29 @@
+Import math and find square root of 144.
+
+Use math to calculate factorial of a number.
+
+Use random to generate a random integer between 1–100.
+
+Use random to shuffle a list.
+
+Write a program to list all files in the current directory using os.
+
+Use os to create a new folder.
+
+Use os to delete a file.
+
+Use sys.argv to accept command-line arguments and print them.
+
+Create a custom module with a function greet(name) and import it.
+
+Write a program to use from math import pi and calculate area of a circle.
+
+Import datetime module and print current date and time.
+
+Import calendar and display the calendar of 2025.
+
+Write a program using os to check if a file exists.
+
+Use platform module to print OS name and version.
+
+Create a package with two modules and import them in a main script.

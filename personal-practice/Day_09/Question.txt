@@ -1,0 +1,59 @@
+Write a function that takes any number of arguments and returns their sum.
+
+Write a function that takes keyword arguments and prints them.
+
+Create a function with default argument values.
+
+Write a function that returns both the sum and product of two numbers.
+
+Write a function that swaps two numbers using return values.
+
+Use *args to write a function that returns the maximum number.
+
+Use **kwargs to accept details of a student (name, age, roll) and print them.
+
+Write a lambda function to calculate the square of a number.
+
+Write a lambda function to filter even numbers from a list.
+
+Write a lambda function to sort a list of tuples by second element.
+
+Demonstrate local vs global variables with the same name.
+
+Use nonlocal to modify a variable in nested functions.
+
+Write a program with try-except to handle divide by zero.
+
+Handle multiple exceptions (ValueError, TypeError).
+
+Use finally block to always print “Execution Completed.”
+
+Write a program that raises a custom exception if age < 18.
+
+Create a custom exception class NegativeNumberError and use it.
+
+Write a program to read input and handle if user enters non-integer.
+
+Write a program that handles IndexError in list access.
+
+Write a program that handles KeyError in dictionary access.
+
+Combine try-except-else-finally in one program.
+
+Write a function that accepts numbers and raises an exception if negative.
+
+Write a function with multiple return values (sum, avg, max, min).
+
+Write a program using lambda + map() to double each element in a list.
+
+Write a program using lambda + filter() to get all prime numbers from a list.
+
+Write a program using lambda + reduce() to calculate factorial.
+
+Create a nested function and demonstrate variable scope.
+
+Write a program that handles ZeroDivisionError and ValueError in one block.
+
+Write a function that accepts two numbers and raises TypeError if not integers.
+
+Write a program that defines and raises your own exception OddNumberError if input is odd.

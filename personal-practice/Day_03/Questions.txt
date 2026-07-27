@@ -1,0 +1,15 @@
+Functions (Q19–Q24)
+19. Write a function to check if a number is prime.
+20. Write a function to return factorial of a number.
+21. Write a function that takes a string and returns it reversed.
+22. Write a function to count vowels in a string.
+23. Write a function that finds the maximum of three numbers.
+24. Write a function that accepts *args and returns their sum.
+
+Patterns (Q25–Q30)
+25. Print a 5x5 square of *.
+26. Print a right-angled triangle with *.
+27. Print an inverted right-angled triangle with *.
+28. Print a pyramid with *.
+29. Print an inverted pyramid with *.
+30. Print a diamond shape with *.

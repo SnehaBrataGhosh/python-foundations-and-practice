@@ -1,0 +1,27 @@
+Create a Person class and Teacher class that inherits from it.
+
+Demonstrate multiple inheritance with Child inheriting from Father and Mother.
+
+Show how to override a method in child class.
+
+Use super() to call parent class method from child.
+
+Create a class with @classmethod that modifies a class variable.
+
+Create a MathUtils class with static methods add, sub.
+
+Write a program showing hierarchical inheritance.
+
+Write a program showing multilevel inheritance.
+
+Show constructor overriding in inheritance.
+
+Demonstrate how method resolution order (MRO) works.
+
+Write an example showing isinstance() and issubclass().
+
+Write a program where parent has a method and child overrides it differently.
+
+Show multiple constructors using @classmethod.
+
+Demonstrate hybrid inheritance with 3–4 classes.

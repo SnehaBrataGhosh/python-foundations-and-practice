@@ -1,0 +1,35 @@
+Tuples
+
+Create a tuple and print the 3rd element.
+
+Write a program to find the index of a given element in a tuple.
+
+Convert a tuple into a list and back to a tuple.
+
+Sets
+
+Write a program to find the union of two sets.
+
+Write a program to find the intersection of two sets.
+
+Remove duplicates from a list using a set.
+
+Check if a set is a subset of another set.
+
+Dictionaries
+
+Create a dictionary of 5 students with their marks and print it.
+
+Write a program to find the key with the maximum value in a dictionary.
+
+Merge two dictionaries into one.
+
+Write a program to count the frequency of characters in a string using dictionary.
+
+Write a program to check if a key exists in a dictionary.
+
+Create a nested dictionary for employees (id, name, dept) and print values.
+
+Convert two lists into a dictionary (keys & values).
+
+Write a program to sort a dictionary by its values.

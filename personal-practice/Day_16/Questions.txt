@@ -1,0 +1,29 @@
+Demonstrate polymorphism using same method name in different classes.
+
+Show polymorphism with built-in functions (len() on string & list).
+
+Implement operator overloading for + in a Vector class.
+
+Implement operator overloading for > in a Student class comparing marks.
+
+Demonstrate encapsulation with public, private, protected variables.
+
+Write a class Book with __str__ returning formatted details.
+
+Implement __len__ method in Playlist class returning no. of songs.
+
+Create a class with __add__ to add two objects.
+
+Write a program to overload __eq__ (== operator).
+
+Show polymorphism with abstract base class (abc module).
+
+Create an abstract class Shape with methods area and perimeter. Implement it in Circle & Rectangle.
+
+Write a program demonstrating duck typing.
+
+Show multiple dunder methods (__str__, __repr__, __len__) in one class.
+
+Demonstrate data hiding using name mangling (__var).
+
+Write a class that implements both __iter__ and __next__ (iterator protocol).
