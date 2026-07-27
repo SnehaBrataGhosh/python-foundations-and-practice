@@ -3,7 +3,6 @@ Chapter 1 – Modules and First Programs
 Overview
 This folder contains my first Python programs while learning how to run scripts and use external modules. It includes simple output programs, a small “joke generator” using a third-party library, a text-to-speech test, and a directory listing script using the standard library.
 
-
 Concepts Covered
 - Running Python scripts from the terminal/IDE
 - print() and multi-line strings (triple quotes)
