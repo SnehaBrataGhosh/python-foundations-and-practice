@@ -57,4 +57,5 @@ If you are reviewing this for a role — thank you for taking the time. I am sti
 ---
 ## Contact
 GitHub: [@SnehaBrataGhosh](https://github.com/SnehaBrataGhosh)
+LinkdIn: [@Sneha Brata Ghosh](www.linkedin.com/in/sneha-brata-ghosh-779730375)
 Feel free to open an issue or reach out if something here is unclear or broken.
