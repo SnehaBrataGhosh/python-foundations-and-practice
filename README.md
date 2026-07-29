@@ -1,8 +1,8 @@
 # Python Foundations & Practice
-A personal learning repo where I worked through Python basics chapter by chapter and solve small practice problems every day.
-I built this while preparing for software roles. It is not a finished product — it is a record of how I learn, practice, and improve over time.
-I already made multiple reops for ech chapter, I learnt my mistake and now I have documented my learnings in one single repo,
-I belive learing is the forever practice, I made a mistake and i am now learing and improving myself
+- A personal learning repo where I worked through Python basics chapter by chapter and solve small practice problems every day.
+- I built this while preparing for software roles. It is not a finished product — it is a record of how I learn, practice, and improve over time.
+- I already made multiple reops for ech chapter, I learnt my mistake and now I have documented my learnings in one single repo,
+- I belive learing is the forever practice, I made a mistake and i am now learing and improving myself
 ---
 ## What this repo is
 Most folders here are small `.py` scripts. Each one tries to solve one idea: read input, use a loop, write a function, open a file, define a class, and so on.
@@ -56,6 +56,5 @@ I wanted one place to show:
 If you are reviewing this for a role — thank you for taking the time. I am still early in my journey, but I am consistent and willing to learn from feedback.
 ---
 ## Contact
-GitHub: [@SnehaBrataGhosh](https://github.com/SnehaBrataGhosh)
-LinkdIn: [@Sneha Brata Ghosh](www.linkedin.com/in/sneha-brata-ghosh-779730375)
-Feel free to open an issue or reach out if something here is unclear or broken.
+- GitHub: [@SnehaBrataGhosh](https://github.com/SnehaBrataGhosh)
+- Feel free to open an issue or reach out if something here is unclear or broken.
